@@ -1,4 +1,4 @@
-# desktop.get { }:
+# <img src=https://cdn-icons-png.flaticon.com/512/685/685388.png width=28px> desktop.get :
 
 ### <u>about : </u>
 get object provide a lot of functions that allow you to get properties from desktop object
