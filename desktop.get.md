@@ -1,10 +1,16 @@
-# desktop.get :
+# desktop.get { }:
 
 ### <u>about : </u>
 get object provide a lot of functions that allow you to get properties from desktop object
 
 ### <u>table of content :</u>
-* window
+<details open> 
+<summary> window { } :</summary>
+
+* html( )
+* css( )
+
+</details>
 
 ### <u>example : </u>
 ```javascript
