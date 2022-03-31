@@ -1,1 +1,1 @@
-# desktop object :
+# desktop :
