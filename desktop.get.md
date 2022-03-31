@@ -1,7 +1,7 @@
 # desktop.get :
 
 ### <u>about : </u>
-get object provide a lot of function that allow you to get properties from desktop object
+get object provide a lot of functions that allow you to get properties from desktop object
 
 ### <u>table of content :</u>
 * window
