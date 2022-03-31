@@ -5,10 +5,10 @@ get object provide a lot of functions that allow you to get properties from desk
 
 ### <u>table of content :</u>
 <details open> 
-<summary> window { } :</summary>
+<summary>  <img src=https://cdn-icons-png.flaticon.com/512/685/685388.png width=18px> window :</summary>
 
-* html( )
-* css( )
+ * <img src=https://cdn-icons-png.flaticon.com/512/1774/1774106.png width=18px> html 
+ * <img src=https://cdn-icons-png.flaticon.com/512/1774/1774106.png width=18px> css 
 
 </details>
 
