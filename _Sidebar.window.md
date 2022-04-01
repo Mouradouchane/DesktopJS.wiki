@@ -9,29 +9,29 @@
 </summary>
 
  <ul>  <!-- list -->
-<il>
+<li>
 <img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> <a href="./desktop.env"> env </a>
-</il>
+</li>
 
-<il>
+<li>
 <img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> <a href="./desktop.get"> get </a>
-</il>
+</li>
 
-<il>
+<li>
 <img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> <a href="./desktop.set"> set </a>
-</il>
+</li>
 
-<il>
+<li>
 <img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> <a href="./desktop.new"> new </a>
-</il>
+</li>
 
-<il>
+<li>
 <img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> <a href="./desktop.delete"> delete </a>
-</il>
+</li>
 
-<il>
+<li>
 <img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> <a href="./desktop.running"> running </a>
-</il>
+</li>
 
 </ul>
 </details>
@@ -52,25 +52,25 @@
 <ul>  <!-- list -->
 
 
-<il>
+<li>
 <img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> <a href="./desktop.get"> get </a>
-</il>
+</li>
 
-<il>
+<li>
 <img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> <a href="./desktop.set"> set </a>
-</il>
+</li>
 
-<il>
+<li>
 <img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> <a href="./desktop.new"> is </a>
-</il>
+</li>
 
-<il>
+<li>
 <img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> <a href="./desktop.delete"> on </a>
-</il>
+</li>
 
-<il>
+<li>
 <img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> <a href="./desktop.running"> dom </a>
-</il>
+</li>
 
 </ul>
 </details>
@@ -90,25 +90,25 @@
 <ul>  <!-- list -->
 
 
-<il>
+<li>
 <img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> <a href="./desktop.get"> get </a>
-</il>
+</li>
 
-<il>
+<li>
 <img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> <a href="./desktop.set"> set </a>
-</il>
+</li>
 
-<il>
+<li>
 <img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> <a href="./desktop.new"> is </a>
-</il>
+</li>
 
-<il>
+<li>
 <img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> <a href="./desktop.delete"> on </a>
-</il>
+</li>
 
-<il>
+<li>
 <img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> <a href="./desktop.running"> dom </a>
-</il>
+</li>
 
 </ul>
 </details>
