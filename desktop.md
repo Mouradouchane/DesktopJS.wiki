@@ -4,6 +4,7 @@
 main object who control everything , also it's a structure of objects , you can take a look at image preview and table of content for more understanding
 
 ### <img src=https://cdn-icons-png.flaticon.com/512/2659/2659360.png width=16px>  preview :
+<img src="../imgs/desktop plan.png">
 
 ### <img src=https://cdn-icons-png.flaticon.com/512/4394/4394574.png width=16px> table of content :
 
