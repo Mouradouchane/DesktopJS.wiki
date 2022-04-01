@@ -1,33 +1,116 @@
+<!-- desktop list -->
 <details open> 
-<summary> <img src=https://cdn-icons-png.flaticon.com/512/559/559736.png title="class/module" width=18px> <a href="./desktop"> desktop </a> </summary>
 
-* <img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> [env](./desktop.env)
-* <img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> [get](./desktop.get)
-* <img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> [set](./desktop.set)
-* <img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> [new](./desktop.new)
-* <img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> [delete](./desktop.delete)
-* <img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> [running](./desktop.running)
+<summary> 
+<!-- type logo -->
+<img src=https://cdn-icons-png.flaticon.com/512/559/559736.png title="class/module" width=18px> 
+<!-- link title -->
+<a href="./desktop"> desktop </a> 
+</summary>
 
+ <ul>  <!-- list -->
+<il>
+<img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> <a href="./desktop.env"> env </a>
+</il>
+
+<il>
+<img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> <a href="./desktop.get"> get </a>
+</il>
+
+<il>
+<img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> <a href="./desktop.set"> set </a>
+</il>
+
+<il>
+<img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> <a href="./desktop.new"> new </a>
+</il>
+
+<il>
+<img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> <a href="./desktop.delete"> delete </a>
+</il>
+
+<il>
+<img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> <a href="./desktop.running"> running </a>
+</il>
+
+</ul>
 </details>
 
+
+
+
+<!-- global element list -->
 <details> 
-<summary> <img src=https://cdn-icons-png.flaticon.com/512/559/559736.png title="class/module" width=18px> global_element  </summary>
 
-* <img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> get
-* <img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> set
-* <img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> is
-* <img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> on
-* <img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> dom
+<summary> 
+<!-- type logo -->
+<img src=https://cdn-icons-png.flaticon.com/512/559/559736.png title="class/module" width=18px> 
+<!-- link title -->
+<a href="./global_element"> global_element </a> 
+</summary>
 
+<ul>  <!-- list -->
+
+
+<il>
+<img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> <a href="./desktop.get"> get </a>
+</il>
+
+<il>
+<img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> <a href="./desktop.set"> set </a>
+</il>
+
+<il>
+<img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> <a href="./desktop.new"> is </a>
+</il>
+
+<il>
+<img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> <a href="./desktop.delete"> on </a>
+</il>
+
+<il>
+<img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> <a href="./desktop.running"> dom </a>
+</il>
+
+</ul>
 </details>
 
-<details> 
-<summary> <img src=https://cdn-icons-png.flaticon.com/512/559/559736.png title="class/module" width=18px> window  </summary>
 
-* <img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> get
-* <img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> set
-* <img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> is
-* <img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> on
-* <img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> dom
 
+<!-- window list -->
+<details > 
+
+<summary> 
+<!-- type logo -->
+<img src=https://cdn-icons-png.flaticon.com/512/559/559736.png title="class/module" width=18px> 
+<!-- link title -->
+<a href="./window"> window </a> 
+</summary>
+
+<ul>  <!-- list -->
+
+
+<il>
+<img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> <a href="./desktop.get"> get </a>
+</il>
+
+<il>
+<img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> <a href="./desktop.set"> set </a>
+</il>
+
+<il>
+<img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> <a href="./desktop.new"> is </a>
+</il>
+
+<il>
+<img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> <a href="./desktop.delete"> on </a>
+</il>
+
+<il>
+<img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> <a href="./desktop.running"> dom </a>
+</il>
+
+</ul>
 </details>
+
+
