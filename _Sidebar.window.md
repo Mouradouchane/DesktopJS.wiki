@@ -1,4 +1,4 @@
-<details> 
+<details open> 
 <summary> <img src=https://cdn-icons-png.flaticon.com/512/559/559736.png title="class/module" width=18px> <a href="./desktop"> desktop </a> </summary>
 
 * <img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> [env](./desktop.env)
