@@ -1,1 +1,1 @@
-# desktop.new :
+# desktop.delete :
