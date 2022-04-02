@@ -1,4 +1,6 @@
+<!Doctype html>
 <!-- ==== desktop ==== -->
+
 <details open>
 
 <summary> 
