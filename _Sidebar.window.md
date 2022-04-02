@@ -17,25 +17,25 @@
 <!-- ==== get ==== -->
 <li>
 <details>
-<summary>
-<img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px>
-<a href="./desktop.get"> get </a>
-</summary>
+    <summary>
+        <img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px>
+        <a href="./desktop.get"> get </a>
+    </summary>
 
 <ul style="list-style-type:none;">
 
 <!-- ==== get.window ==== -->
 <li>
-<details>
-<summary>
-<img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px>
-<a href="./desktop.get"> window </a>
-</summary>
-<ul style="list-style-type:none;">
-<li> <img src=https://cdn-icons-png.flaticon.com/512/1774/1774106.png width=18px> html </li>
-<li> <img src=https://cdn-icons-png.flaticon.com/512/1774/1774106.png width=18px> css </li>
-</ul>
-</details>
+    <details>
+        <summary>
+            <img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px>
+            <a href="./desktop.get"> window </a>
+        </summary>
+        <ul style="list-style-type:none;">
+            <li> <img src=https://cdn-icons-png.flaticon.com/512/1774/1774106.png width=18px> <a href="./desktop.get"> html </a> </li>
+            <li> <img src=https://cdn-icons-png.flaticon.com/512/1774/1774106.png width=18px> <a href="./desktop.get"> css </a>  </li>
+        </ul>
+    </details>
 </li>
 
 </ul>
