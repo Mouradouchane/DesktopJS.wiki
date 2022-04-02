@@ -50,6 +50,24 @@
 <a href="./desktop.set"> set </a>
 </summary>
 
+<ul style="list-style-type:none;">
+
+<!-- ==== set.window ==== -->
+<li>
+    <details>
+        <summary>
+            <img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px>
+            <a href="./desktop.get"> window </a>
+        </summary>
+        <ul style="list-style-type:none;">
+            <li> <img src=https://cdn-icons-png.flaticon.com/512/1774/1774106.png width=18px> <a href="./desktop.set"> html </a> </li>
+            <li> <img src=https://cdn-icons-png.flaticon.com/512/1774/1774106.png width=18px> <a href="./desktop.set"> css  </a> </li>
+        </ul>
+    </details>
+</li>
+
+</ul>
+
 </details>
 </li>
 
@@ -60,6 +78,12 @@
 <img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px>
 <a href="./desktop.new"> new </a>
 </summary>
+
+<ul style="list-style-type:none;">
+
+<li> <img src=https://cdn-icons-png.flaticon.com/512/1774/1774106.png width=18px> <a href="./desktop.new"> window </a> </li>
+
+</ul>
 
 </details>
 </li>
