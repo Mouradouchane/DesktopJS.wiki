@@ -1,4 +1,3 @@
-
 class summry{
 
     name = "summry";
@@ -117,7 +116,8 @@ const object_img   = "https://cdn-icons-png.flaticon.com/512/551/551227.png";
 const class_img    = "https://cdn-icons-png.flaticon.com/512/559/559736.png";
 const function_img = "https://cdn-icons-png.flaticon.com/512/1774/1774106.png";
 
-const   desktop = new summry("desktop","class","./desktop",true);
+// desktop sidebar ===============================================
+const   desktop = new summry("desktop","class","./desktop.md",true);
 
 const   desktop_set = new summry("set","object");
         desktop_set.add_e(
@@ -138,3 +138,37 @@ const   desktop_running = new summry("running","object");
 
 desktop.add_s(desktop_set  , desktop_get , desktop_new , desktop_delete , desktop_env , desktop_running);
 desktop.render();
+// ================================================================
+
+// window sidebar =================================================
+const WINDOW = new summry("window" , "class" , "./window.md" , true);
+const window_get = new summry("get","object","./window_get.md");
+const window_set = new summry("set","object","./window_set.md");
+const window_dom = new summry("dom","object","./window_dom.md");
+const window_is  = new summry("is","object","./window_is.md");
+const window_on  = new summry("on","object","./window_on.md");
+
+window_get.add_e(
+    new element("x","function","./window_get_x.md"),
+    new element("y","function","./window_get_y.md"),
+    new element("id","function","./window_get_id.md"),
+    new element("width","function","./window_get_width.md"),
+    new element("height","function","./window_get_height.md"),
+    new element("visible","function","./window_get_visible.md"),
+    new element("title","function","./window_get_title.md"),
+    new element("values","function","./window_get_values.md"),
+    new element("resize_h","function","./window_get_resize_w.md"),
+    new element("resize_w","function","./window_get_resize_w.md"),
+);
+
+window_set.add_e(
+    new element("x","function","./window_set_x.md"),
+    new element("y","function","./window_set_y.md"),
+    new element("width","function","./window_set_width.md"),
+    new element("height","function","./window_set_height.md"),
+    new element("title","function","./window_set_title.md"),
+    new element("values","function","./window_set_values.md"),
+);
+
+WINDOW.add_s(window_get , window_set , window_dom , window_is , window_on );
+WINDOW.render();
