@@ -34,7 +34,7 @@ class summry{
         this.a.target = "_blank";
 
         this.img.src = (this.type == "object") ? object_img : class_img;
-        this.img.style.width = "18px";
+        this.img.setAttribute("width" , "18px");
 
         this.summary.append(this.img);
         this.summary.append(this.a);
@@ -98,7 +98,7 @@ class element{
         this.a = document.createElement("a");
 
         this.img.src = (this.type == "object") ? object_img : (this.type == "function") ? function_img : null;
-        this.img.width = "18px";
+        this.img.setAttribute("width" , "18px");
 
         this.a.textContent = this.name;
         if(this.path != null) this.a.href = this.path;
