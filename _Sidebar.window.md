@@ -1,1 +1,64 @@
-<details id="desktop_deatils" open=""><summary id="desktop_name"><img src="https://cdn-icons-png.flaticon.com/512/559/559736.png" width="18px"><a href="./desktop" target="_blank">desktop</a></summary><ul id="desktop_list"><details id="set_deatils"><summary id="set_name"><img src="https://cdn-icons-png.flaticon.com/512/551/551227.png" width="18px"><a target="_blank">set</a></summary><ul id="set_list"><li><img src="https://cdn-icons-png.flaticon.com/512/1774/1774106.png" width="18px"><a target="_blank">html</a></li><li><img src="https://cdn-icons-png.flaticon.com/512/1774/1774106.png" width="18px"><a target="_blank">css</a></li></ul></details><details id="get_deatils"><summary id="get_name"><img src="https://cdn-icons-png.flaticon.com/512/551/551227.png" width="18px"><a target="_blank">get</a></summary><ul id="get_list"><li><img src="https://cdn-icons-png.flaticon.com/512/1774/1774106.png" width="18px"><a target="_blank">html</a></li><li><img src="https://cdn-icons-png.flaticon.com/512/1774/1774106.png" width="18px"><a target="_blank">css</a></li></ul></details><details id="new_deatils"><summary id="new_name"><img src="https://cdn-icons-png.flaticon.com/512/551/551227.png" width="18px"><a target="_blank">new</a></summary><ul id="new_list"><li><img src="https://cdn-icons-png.flaticon.com/512/1774/1774106.png" width="18px"><a target="_blank">window</a></li></ul></details><details id="delete_deatils"><summary id="delete_name"><img src="https://cdn-icons-png.flaticon.com/512/551/551227.png" width="18px"><a target="_blank">delete</a></summary><ul id="delete_list"></ul></details><details id="env_deatils"><summary id="env_name"><img src="https://cdn-icons-png.flaticon.com/512/551/551227.png" width="18px"><a target="_blank">env</a></summary><ul id="env_list"></ul></details><details id="running_deatils"><summary id="running_name"><img src="https://cdn-icons-png.flaticon.com/512/551/551227.png" width="18px"><a target="_blank">running</a></summary><ul id="running_list"></ul></details></ul></details><details id="window_deatils" open=""><summary id="window_name"><img src="https://cdn-icons-png.flaticon.com/512/559/559736.png" width="18px"><a href="./window" target="_blank">window</a></summary><ul id="window_list"><details id="get_deatils"><summary id="get_name"><img src="https://cdn-icons-png.flaticon.com/512/551/551227.png" width="18px"><a href="./window_get" target="_blank">get</a></summary><ul id="get_list"><li><img src="https://cdn-icons-png.flaticon.com/512/1774/1774106.png" width="18px"><a target="_blank">x</a></li><li><img src="https://cdn-icons-png.flaticon.com/512/1774/1774106.png" width="18px"><a target="_blank">y</a></li><li><img src="https://cdn-icons-png.flaticon.com/512/1774/1774106.png" width="18px"><a target="_blank">id</a></li><li><img src="https://cdn-icons-png.flaticon.com/512/1774/1774106.png" width="18px"><a target="_blank">width</a></li><li><img src="https://cdn-icons-png.flaticon.com/512/1774/1774106.png" width="18px"><a target="_blank">height</a></li><li><img src="https://cdn-icons-png.flaticon.com/512/1774/1774106.png" width="18px"><a target="_blank">visible</a></li><li><img src="https://cdn-icons-png.flaticon.com/512/1774/1774106.png" width="18px"><a target="_blank">title</a></li><li><img src="https://cdn-icons-png.flaticon.com/512/1774/1774106.png" width="18px"><a target="_blank">values</a></li><li><img src="https://cdn-icons-png.flaticon.com/512/1774/1774106.png" width="18px"><a target="_blank">resize_h</a></li><li><img src="https://cdn-icons-png.flaticon.com/512/1774/1774106.png" width="18px"><a target="_blank">resize_w</a></li></ul></details><details id="set_deatils"><summary id="set_name"><img src="https://cdn-icons-png.flaticon.com/512/551/551227.png" width="18px"><a href="./window_set" target="_blank">set</a></summary><ul id="set_list"><li><img src="https://cdn-icons-png.flaticon.com/512/1774/1774106.png" width="18px"><a target="_blank">x</a></li><li><img src="https://cdn-icons-png.flaticon.com/512/1774/1774106.png" width="18px"><a target="_blank">y</a></li><li><img src="https://cdn-icons-png.flaticon.com/512/1774/1774106.png" width="18px"><a target="_blank">width</a></li><li><img src="https://cdn-icons-png.flaticon.com/512/1774/1774106.png" width="18px"><a target="_blank">height</a></li><li><img src="https://cdn-icons-png.flaticon.com/512/1774/1774106.png" width="18px"><a target="_blank">title</a></li><li><img src="https://cdn-icons-png.flaticon.com/512/1774/1774106.png" width="18px"><a target="_blank">values</a></li></ul></details><details id="dom_deatils"><summary id="dom_name"><img src="https://cdn-icons-png.flaticon.com/512/551/551227.png" width="18px"><a href="./window_dom" target="_blank">dom</a></summary><ul id="dom_list"></ul></details><details id="is_deatils"><summary id="is_name"><img src="https://cdn-icons-png.flaticon.com/512/551/551227.png" width="18px"><a href="./window_is" target="_blank">is</a></summary><ul id="is_list"></ul></details><details id="on_deatils"><summary id="on_name"><img src="https://cdn-icons-png.flaticon.com/512/551/551227.png" width="18px"><a href="./window_on" target="_blank">on</a></summary><ul id="on_list"></ul></details></ul></details>
+<details id=desktop_deatils open=true >
+<summary id=desktop_summary >
+<img src=https://cdn-icons-png.flaticon.com/512/559/559736.png width='18px' >
+<a target='_blank' href=./desktop > desktop </a>
+</summary><ul id=desktop_list >
+<details id=set_deatils open=false >
+<summary id=set_summary >
+<img src=https://cdn-icons-png.flaticon.com/512/551/551227.png width='18px' >
+<a target='_blank' href= > set </a>
+</summary><ul id=set_list >
+<li id=html_list >
+<img src=https://cdn-icons-png.flaticon.com/512/1774/1774106.png width='18px' >
+<a target='_blank' href= > html </a>
+</li><li id=css_list >
+<img src=https://cdn-icons-png.flaticon.com/512/1774/1774106.png width='18px' >
+<a target='_blank' href= > css </a>
+</li></ul>
+</details>
+<details id=get_deatils open=false >
+<summary id=get_summary >
+<img src=https://cdn-icons-png.flaticon.com/512/551/551227.png width='18px' >
+<a target='_blank' href= > get </a>
+</summary><ul id=get_list >
+<li id=html_list >
+<img src=https://cdn-icons-png.flaticon.com/512/1774/1774106.png width='18px' >
+<a target='_blank' href= > html </a>
+</li><li id=css_list >
+<img src=https://cdn-icons-png.flaticon.com/512/1774/1774106.png width='18px' >
+<a target='_blank' href= > css </a>
+</li></ul>
+</details>
+<details id=set_deatils open=false >
+<summary id=set_summary >
+<img src=https://cdn-icons-png.flaticon.com/512/551/551227.png width='18px' >
+<a target='_blank' href= > set </a>
+</summary><ul id=set_list >
+<li id=window_list >
+<img src=https://cdn-icons-png.flaticon.com/512/1774/1774106.png width='18px' >
+<a target='_blank' href= > window </a>
+</li></ul>
+</details>
+<details id=delete_deatils open=false >
+<summary id=delete_summary >
+<img src=https://cdn-icons-png.flaticon.com/512/551/551227.png width='18px' >
+<a target='_blank' href= > delete </a>
+</summary><ul id=delete_list >
+</ul>
+</details>
+<details id=env_deatils open=false >
+<summary id=env_summary >
+<img src=https://cdn-icons-png.flaticon.com/512/551/551227.png width='18px' >
+<a target='_blank' href= > env </a>
+</summary><ul id=env_list >
+</ul>
+</details>
+<details id=running_deatils open=false >
+<summary id=running_summary >
+<img src=https://cdn-icons-png.flaticon.com/512/551/551227.png width='18px' >
+<a target='_blank' href= > running </a>
+</summary><ul id=running_list >
+</ul>
+</details>
+</ul>
+</details>
