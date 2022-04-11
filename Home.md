@@ -6,7 +6,6 @@ you can also find **codes as examples** with anything in this library .
 
 ### <u> table of content </u>
 * [desktop](./desktop)
-* [global_element](./global_element)
 * [window](./window)
 
 
