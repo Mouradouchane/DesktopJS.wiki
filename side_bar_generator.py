@@ -35,7 +35,7 @@ class summary:
     
 
     # append elements as "children"
-    def add_elementlement (self,*elements):
+    def add_element (self,*elements):
 
         for e in range( len(elements) ):
             self.children["elements"].append(elements[e])
@@ -51,7 +51,7 @@ class summary:
         self.deatils = f"<details id={self.name}_deatils {'open' if self.is_open else 'close'} >"
         self.summary = f"<summary id={self.name}_summary >"
         self.li = f"<ul id={self.name}_list >"
-        self.img = f"<img src={object_img if self.type == 'object' else class_img} width='18px' >"
+        self.img = f"<img src=./imgs/{self.type}.png width='18px' title={self.type} >"
         self.a = f"<a target='_blank' href={self.path if self.path != None else ''} > {self.name} </a>"
 
         # save genearte html strings in "main var"
@@ -96,7 +96,7 @@ class element:
 
         # create tags and setup it's all
         self.li = f"<li id={self.name}_list >"
-        self.img = f"<img src={object_img if self.type == 'object' else function_img} width='18px' >"
+        self.img = f"<img src=./imgs/{self.type}.png width='18px' title={self.type} >"
         self.a = f"<a target='_blank' href={self.path if self.path != None else ''} > {self.name} </a>"
 
         # save genearte html strings in "main var"
@@ -108,11 +108,6 @@ class element:
 
 
 print("setup ( 1 / 3 )")
-
-# just icon's link's
-object_img   = "https://cdn-icons-png.flaticon.com/512/551/551227.png"
-class_img    = "https://cdn-icons-png.flaticon.com/512/559/559736.png"
-function_img = "https://cdn-icons-png.flaticon.com/512/1774/1774106.png"
 
 # === start write side_bar list ====
 
@@ -184,13 +179,13 @@ window_set.add_element(
 )
 
 window_on.add_element(
-    element("drag","function"),
-    element("drag_start","function"),
-    element("drag_end","function"),
-    element("open","function"),
-    element("close","function"),
-    element("minimize","function"),
-    element("maximize","function"),
+    element("drag","event"),
+    element("drag_start","event"),
+    element("drag_end","event"),
+    element("open","event"),
+    element("close","event"),
+    element("minimize","event"),
+    element("maximize","event"),
 )
 
 window.add_summary(
