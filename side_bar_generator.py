@@ -204,20 +204,20 @@ window.generate()
 print("generate ( 2 / 3 )")
 
 # function who get generated html string and save it in file 
-def save_html():
-
-    # main var with full html 
-    global html_string
+def save_html( str_you_want_to_save , append = False  ):
 
     # open target file 
     file_name = "_Sidebar.window.md" 
-    file = open(file_name,"w")
+
+    # w : write over all mode 
+    # a : push_back or append mode 
+    file = open(file_name, f"{'a' if append else 'w'}")
 
     # write html in file and close the file
     print("writing to the file ( 3 / 3 )")
-    file.write( html_string )
+    file.write( str_you_want_to_save )
 
     file.close()
 
 
-save_html()
+save_html( html_string )
