@@ -195,6 +195,10 @@ window.add_summary(
     window_on,
     window_is,
 )
+
+window.add_element(
+    element("open","function","./window_open")
+)
 # =====================================================
 
 # generate html for all 
