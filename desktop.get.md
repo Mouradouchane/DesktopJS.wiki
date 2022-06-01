@@ -1,24 +1,19 @@
-# <img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=28px> desktop.get :
+<h1> <img src=./imgs/object.png title=object width=28px>  desktop.get : </h1>
+<h3> <img src=./imgs/info.png title=info width=16px>  about :</h3>
+<p> get object provide a lot of functions that allow you to get properties from desktop object </p><h3> <img src=./imgs/list.png title=list of objects functions ... width=16px>  table of content :</h3>
 
-### <img src=https://cdn-icons-png.flaticon.com/512/189/189664.png width=16px> about :
-get object provide a lot of functions that allow you to get properties from desktop object
+* <img src=./imgs/function.png title=function width=16px>html
 
-### <img src=https://cdn-icons-png.flaticon.com/512/4394/4394574.png width=16px> table of content :
-<details open> 
-<summary> <img src=https://cdn-icons-png.flaticon.com/512/551/551227.png title="object" width=18px> window :</summary>
+* <img src=./imgs/function.png title=function width=16px>css
+<h3> <img src=./imgs/code.png title=example of code width=16px>  example :</h3>
 
- * <img src=https://cdn-icons-png.flaticon.com/512/1774/1774106.png width=18px> html 
- * <img src=https://cdn-icons-png.flaticon.com/512/1774/1774106.png width=18px> css 
-
-</details>
-
-### <img src=https://cdn-icons-png.flaticon.com/512/813/813298.png width=16px> example :
 ```javascript
 // make new desktop object
 const DESKTOP = new desktop();
 
-// some code here ...
+// set window html template to DESKTOP
+DESKTOP.set.window.html( win_html );
 
-// using "get object" for getting window template html 
+// using "get object" for getting window html 
 console.log( DESKTOP.get.window.html() );
 ```
