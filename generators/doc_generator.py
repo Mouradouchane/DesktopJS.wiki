@@ -81,3 +81,143 @@ class generator :
             return True
         
         else : return False
+
+    def set( self , html_string = ""):
+        self.doc += html_string
+
+    def summary( self , full_summary = ""):
+        self.doc += full_summary
+
+# <summary> it's self with <deatils>
+class summary:
+
+    # summary constructor 
+    def __init__(self,summary_name = "summary" ,  summary_type = "class" , path = None , is_open = False):
+        
+        # summary data
+        self.name = summary_name
+        self.type = summary_type # type of icon behind name
+        self.path = path # path link for click 
+        self.is_open = is_open
+
+        # html strings
+        self.deatils  = None
+        self.summary  = None
+        self.img = None
+        self.a = None
+        self.li = None
+
+        # nested elements in this summary
+        self.children = {
+            "summries" : [],
+            "elements" : []
+        }
+
+
+    # append summary as "children"
+    def summary (self,*summries):
+
+        for i in range( len(summries) ) :
+            self.children["summries"].append(summries[i])
+    
+
+    # append elements as "children"
+    def element (self,*elements):
+
+        for e in range( len(elements) ):
+            self.children["elements"].append(elements[e])
+
+
+    # main function who generate html string "recursively"
+    def generate ( self ):
+        
+        # pass main var
+        html_string = ""
+
+        # create tags and setup it's all
+        self.deatils = f"<details id={self.name}_deatils {'open' if self.is_open else 'close'} >"
+        self.summary = f"<summary id={self.name}_summary >"
+        self.li = f"<ul id={self.name}_list >"
+        self.img = f"<img src=./imgs/{self.type}.png width='18px' title={self.type} >"
+        self.a = f"<a target='_blank' href={self.path if self.path != None else ''} > {self.name} </a>"
+
+        # save genearte html strings in "main var"
+        html_string += self.deatils + "\n"
+        html_string += self.summary + "\n"
+        html_string += self.img + "\n"
+        html_string += self.a + "\n"
+        html_string += "</summary>" 
+        html_string += self.li + "\n"
+
+        # recursive call for summaries
+        for i in range( len(self.children["summries"])):
+            html_string += self.children["summries"][i].generate()
+
+        # recursive call for elements
+        for i in range( len(self.children["elements"])):
+            html_string += self.children["elements"][i].generate()
+
+        # last step close tags
+        html_string += "</ul>" + "\n"
+        html_string += "</details>" + "\n"
+
+        return html_string
+
+
+
+# elements in <ul> "list"
+class element:
+
+    # element constructor
+    def __init__(self , name = "element" , Type = "function" , path = None):
+        # data
+        self.name = name
+        self.type = Type
+        self.path = path
+
+        # html strings
+        self.li = None
+        self.img = None
+        self.a = None
+
+    # who genearte element html string
+    def generate( self ):
+        
+        # global html_string
+        html_string = ""
+
+        # create tags and setup it's all
+        self.li = f"<li id={self.name}_list >"
+        self.img = f"<img src=./imgs/{self.type}.png width='18px' title={self.type} >"
+        self.a = f"<a target='_blank' href={self.path if self.path != None else ''} > {self.name} </a>"
+
+        # save genearte html strings in "main var"
+        html_string += self.li + '\n'
+        html_string += self.img + "\n"
+        html_string += self.a + "\n"
+        html_string += "</li>" 
+
+        return html_string
+
+
+
+# function who get generated html string and save it in file 
+def save_html( str_you_want_to_save , append = False  ):
+
+    # open target file 
+    file_name = "../_Sidebar.window.md" 
+
+    try:
+        # w : write over all mode 
+        # a : push_back or append mode 
+        file = open(file_name, f"{'a' if append else 'w'}")
+
+        # write html in file and close the file
+        print("writing ( 3 / 3 )")
+        file.write( str_you_want_to_save )
+
+        file.close()
+        
+    except exception as error:
+        raise error
+

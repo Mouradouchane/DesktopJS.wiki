@@ -8,26 +8,40 @@
 <img src=./imgs/object.png width='18px' title=object >
 <a target='_blank' href=./desktop.set > set </a>
 </summary><ul id=set_list >
+<details id=window_deatils close >
+<summary id=window_summary >
+<img src=./imgs/object.png width='18px' title=object >
+<a target='_blank' href= > window </a>
+</summary><ul id=window_list >
 <li id=html_list >
 <img src=./imgs/function.png width='18px' title=function >
-<a target='_blank' href= > html </a>
+<a target='_blank' href=./desktop_set > html </a>
 </li><li id=css_list >
 <img src=./imgs/function.png width='18px' title=function >
-<a target='_blank' href= > css </a>
+<a target='_blank' href=./desktop_set > css </a>
 </li></ul>
+</details>
+</ul>
 </details>
 <details id=get_deatils close >
 <summary id=get_summary >
 <img src=./imgs/object.png width='18px' title=object >
 <a target='_blank' href=./desktop.get > get </a>
 </summary><ul id=get_list >
+<details id=window_deatils close >
+<summary id=window_summary >
+<img src=./imgs/object.png width='18px' title=object >
+<a target='_blank' href= > window </a>
+</summary><ul id=window_list >
 <li id=html_list >
 <img src=./imgs/function.png width='18px' title=function >
-<a target='_blank' href= > html </a>
+<a target='_blank' href=./desktop_get > html </a>
 </li><li id=css_list >
 <img src=./imgs/function.png width='18px' title=function >
-<a target='_blank' href= > css </a>
+<a target='_blank' href=./desktop_get > css </a>
 </li></ul>
+</details>
+</ul>
 </details>
 <details id=new_deatils close >
 <summary id=new_summary >
@@ -90,9 +104,6 @@
 </li><li id=height_list >
 <img src=./imgs/function.png width='18px' title=function >
 <a target='_blank' href= > height </a>
-</li><li id=visible_list >
-<img src=./imgs/function.png width='18px' title=function >
-<a target='_blank' href= > visible </a>
 </li><li id=resize_h_list >
 <img src=./imgs/function.png width='18px' title=function >
 <a target='_blank' href= > resize_h </a>
@@ -102,6 +113,9 @@
 </li><li id=values_list >
 <img src=./imgs/function.png width='18px' title=function >
 <a target='_blank' href= > values </a>
+</li><li id=style_list >
+<img src=./imgs/function.png width='18px' title=function >
+<a target='_blank' href= > style </a>
 </li></ul>
 </details>
 <details id=set_deatils close >
@@ -124,12 +138,15 @@
 </li><li id=height_list >
 <img src=./imgs/function.png width='18px' title=function >
 <a target='_blank' href= > height </a>
-</li><li id=visible_list >
+</li><li id=visibility_list >
 <img src=./imgs/function.png width='18px' title=function >
-<a target='_blank' href= > visible </a>
-</li><li id=values_list >
+<a target='_blank' href= > visibility </a>
+</li><li id=style_list >
 <img src=./imgs/function.png width='18px' title=function >
-<a target='_blank' href= > values </a>
+<a target='_blank' href= > style </a>
+</li><li id=public_values_list >
+<img src=./imgs/function.png width='18px' title=function >
+<a target='_blank' href= > public_values </a>
 </li></ul>
 </details>
 <details id=dom_deatils close >
@@ -165,6 +182,12 @@
 </li><li id=maximize_list >
 <img src=./imgs/event.png width='18px' title=event >
 <a target='_blank' href= > maximize </a>
+</li><li id=foucs_list >
+<img src=./imgs/event.png width='18px' title=event >
+<a target='_blank' href= > foucs </a>
+</li><li id=blur_list >
+<img src=./imgs/event.png width='18px' title=event >
+<a target='_blank' href= > blur </a>
 </li></ul>
 </details>
 <details id=is_deatils close >
@@ -172,7 +195,19 @@
 <img src=./imgs/object.png width='18px' title=object >
 <a target='_blank' href=./window.is > is </a>
 </summary><ul id=is_list >
-</ul>
+<li id=open_list >
+<img src=./imgs/function.png width='18px' title=function >
+<a target='_blank' href= > open </a>
+</li><li id=close_list >
+<img src=./imgs/function.png width='18px' title=function >
+<a target='_blank' href= > close </a>
+</li></ul>
 </details>
-</ul>
+<li id=open_list >
+<img src=./imgs/function.png width='18px' title=function >
+<a target='_blank' href=./window_open > open </a>
+</li><li id=close_list >
+<img src=./imgs/function.png width='18px' title=function >
+<a target='_blank' href=./window_close > close </a>
+</li></ul>
 </details>
