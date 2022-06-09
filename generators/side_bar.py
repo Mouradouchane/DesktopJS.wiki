@@ -36,37 +36,36 @@ window_is  = summary("is" ,"object" ,"./window.is")
 # append desktop elements =============================
 
 desktop_set_window = summary("window","object")
-desktop_set_window.element(
+
+desktop_set_window.add_element(
     element("html","function","./desktop_set"),
     element("css","function","./desktop_set")
 )
 
-desktop_set.summary(
-    desktop_set_window
-)
+desktop_set.add_summary( desktop_set_window )
 
 desktop_get_window = summary("window","object")
-desktop_get_window.element(
+desktop_get_window.add_element(
     element("html","function","./desktop_get"),
     element("css","function","./desktop_get")
 )
-desktop_get.summary(
-    desktop_get_window
-)
 
-desktop_new.element(
+desktop_get.add_summary(desktop_get_window)
+
+desktop_new.add_element(
     element("window","function"),
 )
 
-desktop.summary(
+desktop.add_summary(
     desktop_set  , desktop_get , desktop_new , 
     desktop_delete , desktop_env , desktop_running
 )
+
 # =====================================================
 
 
 # append window elements =============================
-window_get.element(
+window_get.add_element(
     element("x","function"),
     element("y","function"),
     element("id","function"),
@@ -79,7 +78,7 @@ window_get.element(
     element("style","function"),
 )
 
-window_set.element(
+window_set.add_element(
     element("x","function"),
     element("y","function"),
     element("title","function"),
@@ -90,7 +89,7 @@ window_set.element(
     element("public_values","function"),
 )
 
-window_on.element(
+window_on.add_element(
     element("drag","event"),
     element("drag_start","event"),
     element("drag_end","event"),
@@ -102,13 +101,13 @@ window_on.element(
     element("blur","event"),
 )
 
-window_is.element(
+window_is.add_element(
     element("open","function"),
     element("close","function"),
 )
 
 
-window.summary(
+window.add_summary(
     window_get,
     window_set,
     window_dom,
@@ -116,7 +115,7 @@ window.summary(
     window_is,
 )
 
-window.element(
+window.add_element(
     element("open","function","./window_open"),
     element("close","function","./window_close")
 )

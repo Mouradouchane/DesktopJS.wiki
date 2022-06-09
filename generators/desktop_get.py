@@ -11,7 +11,7 @@ gen.h3("about" , "info" , "info")
 gen.p("get object provide a lot of functions that allow you to get properties from desktop object")
 
 gen.h3("table of content" , "list" , "list of objects functions ...")
-gen.summary( get_desktop_summry() )
+
 gen.li("html","function")
 gen.li("css","function")
 

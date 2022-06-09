@@ -85,9 +85,6 @@ class generator :
     def set( self , html_string = ""):
         self.doc += html_string
 
-    def summary( self , full_summary = ""):
-        self.doc += full_summary
-
 # <summary> it's self with <deatils>
 class summary:
 
@@ -115,16 +112,16 @@ class summary:
 
 
     # append summary as "children"
-    def summary (self,*summries):
+    def add_summary ( self , *summries ) :
 
         for i in range( len(summries) ) :
-            self.children["summries"].append(summries[i])
+            self.children["summries"].append( summries[i] )
     
 
     # append elements as "children"
-    def element (self,*elements):
+    def add_element (self, *elements) :
 
-        for e in range( len(elements) ):
+        for e in range( len(elements) ) :
             self.children["elements"].append(elements[e])
 
 
