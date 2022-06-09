@@ -1,6 +1,7 @@
 
 from doc_generator import generator
-from side_bar import get_desktop_summry,get_window_summry
+# from desktop_summary import desktop
+# from window_summary import window
 
 gen = generator("../desktop.get.md")
 

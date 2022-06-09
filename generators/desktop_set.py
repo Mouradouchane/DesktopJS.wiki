@@ -1,7 +1,7 @@
 
-from doc_generator import generator
+from doc_generator import self
 
-gen = generator("../desktop.set.md")
+gen = self("../desktop.set.md")
 
 
 gen.h1("desktop.set" , "object" , "object")

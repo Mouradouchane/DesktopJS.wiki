@@ -12,6 +12,7 @@ class generator :
         "info" : "./imgs/info.png",
         "code" : "./imgs/code.png",
         "list" : "./imgs/list.png",
+        "preview" : "./imgs/preview.png",
     }
     
     def __init__(self , file_path):
@@ -24,19 +25,22 @@ class generator :
         self.doc += f"<h1> "
 
         if icon != None and type(icon) == str:
-            self.doc += f"<img src={generator.icons[icon]} title={title} width=28px> "
+            self.doc += f"<img src='{self.icons[icon]}' title='{title}' width=28px> "
 
         self.doc += f" {text} : </h1>\n"
 
 
-    def h3( self , text = "" , icon = None , title = ""):
+    def h3( self , text = "" , icon = None , title = "" , line = True):
         
         self.doc += f"<h3> "
 
         if icon != None and type(icon) == str:
-            self.doc += f"<img src={generator.icons[icon]} title={title} width=16px> "
+            self.doc += f"<img src='{self.icons[icon]}' title='{title}' width=16px> "
 
         self.doc += f" {text} :</h3>\n"
+        
+        if line :
+            self.doc += "<hr /> "
 
 
     def p( self , text = ""):
@@ -46,7 +50,7 @@ class generator :
     def li( self , text = "" , icon = None , href = None):
         
         self.doc += "\n* "
-        if(icon != None) : self.doc += f"<img src={generator.icons[icon]} title={icon} width=16px>"
+        if(icon != None) : self.doc += f"<img src='{self.icons[icon]}' title='{icon}' width=16px>"
         
         if(href == None) : self.doc += f"{text}"
         else : self.doc += f"<a href={href}> {text} </a>"
@@ -54,13 +58,16 @@ class generator :
         self.doc += "\n"
 
     def code( self , text = "" , lang = "javascript") :
-        self.doc += f"\n```{lang}"
+        self.doc += f"\n\n```{lang}\n"
         self.doc += text
         self.doc += "```"
 
 
     def img( self , src = "" , size = None , title = ""):
-        self.doc += f"<img src={src} width={size if size != None else ''} title={title}>"
+        self.doc += f"<img src='{src}' width='{size if size != None else ''}' title='{title}'>"
+
+    def table(name_1 = "", name_2 = "" , *colums):
+        pass
 
     def save(self , append = False):
 
@@ -135,8 +142,8 @@ class summary:
         self.deatils = f"<details id={self.name}_deatils {'open' if self.is_open else 'close'} >"
         self.summary = f"<summary id={self.name}_summary >"
         self.li = f"<ul id={self.name}_list >"
-        self.img = f"<img src=./imgs/{self.type}.png width='18px' title={self.type} >"
-        self.a = f"<a target='_blank' href={self.path if self.path != None else ''} > {self.name} </a>"
+        self.img = f"<img src='./imgs/{self.type}.png' width='18px' title='{self.type}' >"
+        self.a = f"<a target='_blank' href='{self.path if self.path != None else ''}' > {self.name} </a>"
 
         # save genearte html strings in "main var"
         html_string += self.deatils + "\n"
