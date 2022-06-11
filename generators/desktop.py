@@ -8,11 +8,15 @@ gen.h1("desktop")
 
 gen.h3("about","info","about this desktop object" , True)
 gen.p("""
-main object , for controlling anything else , 
-like defining (window's , folder's , ...)
-, also it's a structure of sub object's , 
+desktop object it's a mandatory , to control anything else 
+in your virtual desktop , stuff like add/delete (window's , folder's , icon ...)
+. 
+""")
+gen.p("""
+desktop object it's a collection of sub object's 
+works together to get the job done ,
 you can take a look at "preview image" and 
-"desktop objects" for better understanding .
+for better understanding .
 """)
 
 gen.h3("preview","preview","desktop object sub object's" , True)

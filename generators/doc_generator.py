@@ -66,8 +66,13 @@ class generator :
     def img( self , src = "" , size = None , title = ""):
         self.doc += f"<img src='{src}' width='{size if size != None else ''}' title='{title}'>"
 
-    def table(name_1 = "", name_2 = "" , *colums):
-        pass
+    def table(self , name_1 = "", name_2 = "" , *colums):
+        
+        self.doc += '\n'
+        self.doc += f"|{name_1}|{name_2}|"
+
+        for i in range(0 , len( colums ) - 1 , 2):
+            self.doc += f"|{colums[i]}|{colums[i+1]}|"
 
     def save(self , append = False):
 

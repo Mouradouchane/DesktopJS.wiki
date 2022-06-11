@@ -1,11 +1,14 @@
 <h1>  desktop : </h1>
 <h3> <img src='./imgs/info.png' title='about this desktop object' width=16px>  about :</h3>
 <hr /> <p> 
-main object , for controlling anything else , 
-like defining (window's , folder's , ...)
-, also it's a structure of sub object's , 
+desktop object it's a mandatory , to control anything else 
+in your virtual desktop , stuff like add/delete (window's , folder's , icon ...)
+. 
+ </p><p> 
+desktop object it's a collection of sub object's 
+works together to get the job done ,
 you can take a look at "preview image" and 
-"desktop objects" for better understanding .
+for better understanding .
  </p><h3> <img src='./imgs/preview.png' title='desktop object sub object's' width=16px>  preview :</h3>
 <hr /> <img src='./imgs/desktop plan.png' width='' title=''><h3> <img src='./imgs/list.png' title='table of content' width=16px>  desktop objects :</h3>
 <hr /> <details id=desktop_deatils open >
@@ -105,7 +108,3 @@ DESKTOP.set.window.html( window_html_template );
 let new_window = new desktop.new.window(...window_args);
 
 ```
-
-|parameter|description|
-| ------- | ------- |
-|desktop_html_element| main element , where this desktop should be . |
